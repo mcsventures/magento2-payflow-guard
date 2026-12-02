@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="Mconnect\PayflowGuard\Logger\Handler" type="Magento\Framework\Logger\Handler\Base">
+        <arguments>
+            <argument name="fileName" xsi:type="string">/var/log/payflow_guard.log</argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="Mconnect\PayflowGuard\Logger" type="Magento\Framework\Logger\Monolog">
+        <arguments>
+            <argument name="name" xsi:type="string">payflow_guard</argument>
+            <argument name="handlers" xsi:type="array">
+                <item name="file" xsi:type="object">Mconnect\PayflowGuard\Logger\Handler</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <type name="Mconnect\PayflowGuard\Model\Guard">
+        <arguments>
+            <argument name="logger" xsi:type="object">Mconnect\PayflowGuard\Logger</argument>
+        </arguments>
+    </type>
+</config>
