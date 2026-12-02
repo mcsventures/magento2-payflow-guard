@@ -2,6 +2,9 @@
 
 Free Magento 2 module from M-Connect Media. It stops forged PayPal Payflow Pro responses from sending "Payment Transaction Failed" emails on stores that do not use Payflow Pro.
 
+- Product page: [mconnectmedia.com/magento-2-payflow-guard.html](https://www.mconnectmedia.com/magento-2-payflow-guard.html)
+- Background, patches and how to check a store: [Getting a Magento payment transaction failed email every day?](https://www.mconnectmedia.com/blog/magento-payment-transaction-failed-email/)
+
 ## The problem
 
 Many Magento store owners now get daily "Payment Transaction Failed" emails for guest orders they never saw. The amount can be 0.00, and the address fields hold odd text such as `{{depend ...}}` or `{{var ...}}`.
@@ -79,4 +82,4 @@ bin/magento cache:flush
 
 This module is free under the MIT license and comes without warranty. Report problems in [GitHub issues](https://github.com/mcsventures/magento2-payflow-guard/issues).
 
-M-Connect Media builds and maintains Magento 2 stores and extensions. If you need help patching or checking a store, contact us at [mconnectmedia.com](https://www.mconnectmedia.com).
+M-Connect Media builds and maintains Magento 2 stores and extensions. If you need help patching or checking a store, see our [Magento security audit](https://www.mconnectmedia.com/magento-security-audit) and [Magento support plans](https://www.mconnectmedia.com/magento-support-services).
