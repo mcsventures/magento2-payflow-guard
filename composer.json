@@ -3,7 +3,7 @@
     "description": "Stops forged PayPal Payflow Pro responses from triggering \"Payment Transaction Failed\" emails on Magento 2 stores that do not use Payflow Pro.",
     "type": "magento2-module",
     "license": "MIT",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "keywords": ["magento", "magento2", "security", "paypal", "payflow"],
     "homepage": "https://www.mconnectmedia.com",
     "require": {
@@ -15,6 +15,6 @@
     },
     "autoload": {
         "files": ["registration.php"],
-        "psr-4": {"Mconnect\PayflowGuard\\": ""}
+        "psr-4": {"Mconnect\\PayflowGuard\\": ""}
     }
 }

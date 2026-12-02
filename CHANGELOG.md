@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (2026-12-02)
+- Fix the PSR-4 namespace in composer.json. 1.0.0 could not be installed with Composer.
+
 ## 1.0.0 (2026-12-02)
 - First release.
 - Refuse the `handlePayflowProResponse` GraphQL mutation when Payflow Pro is disabled for the store view.
