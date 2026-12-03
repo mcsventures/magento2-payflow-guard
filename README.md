@@ -83,3 +83,9 @@ bin/magento cache:flush
 This module is free under the MIT license and comes without warranty. Report problems in [GitHub issues](https://github.com/mcsventures/magento2-payflow-guard/issues).
 
 M-Connect Media builds and maintains Magento 2 stores and extensions. If you need help patching or checking a store, see our [Magento security audit](https://www.mconnectmedia.com/magento-security-audit) and [Magento support plans](https://www.mconnectmedia.com/magento-support-services).
+
+## More free extensions from M-Connect Media
+
+- Store Health Check: [GitHub](https://github.com/mcsventures/magento2-store-health-check) | [Product page](https://www.mconnectmedia.com/magento-2-store-health-check.html)
+
+All our Magento 2 extensions: https://www.mconnectmedia.com/magento-2-extensions.html
