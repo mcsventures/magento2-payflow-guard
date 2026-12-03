@@ -44,6 +44,31 @@ If your store has received these emails, also check it for signs of compromise u
 | PHP | 7.4 or later (any version your Magento release supports) |
 | Modules | `Magento_Paypal`, `Magento_PaypalGraphQl` |
 
+<!-- mcm-screenshots:start -->
+## Video guide
+
+[![Payflow Guard for Magento 2 video guide](docs/guide-poster.jpg)](docs/guide.mp4)
+
+Click the image to watch the video guide (MP4).
+
+## Screenshots
+
+![Payflow Guard for Magento 2: Payflow Pro is turned off](docs/payflow-pro-off.png)
+*Payflow Pro is turned off* Payflow Guard has no settings of its own. It reads this Enable this Solution switch for Payflow Pro, and blocks Payflow responses on every store view where it is set to No.
+
+![Payflow Guard for Magento 2: A forged decline gets a 404](docs/storefront-route-404.png)
+*A forged decline gets a 404* A bot posts a fake declined Payflow response to /paypal/transparent/response/. The store answers 404, so Magento never records a failed payment or sends the email.
+
+![Payflow Guard for Magento 2: The GraphQL route is closed too](docs/graphql-route-blocked.png)
+*The GraphQL route is closed too* The same fake payload sent to the handlePayflowProResponse mutation gets "This payment method is not available." back. Headless and PWA checkouts get the same protection.
+
+![Payflow Guard for Magento 2: Every blocked request is logged](docs/blocked-requests-log.png)
+*Every blocked request is logged* var/log/payflow_guard.log gets one line per blocked request, with the entry point and the client IP, so you can see how often bots try.
+
+![Payflow Guard for Magento 2, step by step](docs/flow.gif)
+
+<!-- mcm-screenshots:end -->
+
 ## Install with Composer
 
 ```bash
