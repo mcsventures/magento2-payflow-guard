@@ -115,4 +115,6 @@ M-Connect Media builds and maintains Magento 2 stores and extensions. If you nee
 
 - Spam Registration Blocker: [GitHub](https://github.com/mcsventures/magento2-spam-registration-blocker) | [Product page](https://www.mconnectmedia.com/magento-2-spam-registration-blocker.html)
 
+- Admin Login Alert: [GitHub](https://github.com/mcsventures/magento2-admin-login-alert) | [Product page](https://www.mconnectmedia.com/magento-2-admin-login-alert.html)
+
 All our Magento 2 extensions: https://www.mconnectmedia.com/magento-2-extensions.html
