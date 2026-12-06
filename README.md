@@ -117,4 +117,6 @@ M-Connect Media builds and maintains Magento 2 stores and extensions. If you nee
 
 - Admin Login Alert: [GitHub](https://github.com/mcsventures/magento2-admin-login-alert) | [Product page](https://www.mconnectmedia.com/magento-2-admin-login-alert.html)
 
+- Cron Watchdog: [GitHub](https://github.com/mcsventures/magento2-cron-watchdog) | [Product page](https://www.mconnectmedia.com/magento-2-cron-watchdog.html)
+
 All our Magento 2 extensions: https://www.mconnectmedia.com/magento-2-extensions.html
