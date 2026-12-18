@@ -5,7 +5,7 @@
             <argument name="fileName" xsi:type="string">/var/log/payflow_guard.log</argument>
         </arguments>
     </virtualType>
-    <virtualType name="Mconnect\PayflowGuard\Logger" type="Magento\Framework\Logger\Monolog">
+    <virtualType name="Mconnect\PayflowGuard\Logger" type="Monolog\Logger">
         <arguments>
             <argument name="name" xsi:type="string">payflow_guard</argument>
             <argument name="handlers" xsi:type="array">
