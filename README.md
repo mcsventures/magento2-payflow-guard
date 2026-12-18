@@ -137,4 +137,6 @@ M-Connect Media builds and maintains Magento 2 stores and extensions. If you nee
 
 - Email Log: [GitHub](https://github.com/mcsventures/magento2-email-log) | [Product page](https://www.mconnectmedia.com/magento-2-email-log.html)
 
+- CMS Revision History: [GitHub](https://github.com/mcsventures/magento2-cms-revision-history) | [Product page](https://www.mconnectmedia.com/magento-2-cms-revision-history.html)
+
 All our Magento 2 extensions: https://www.mconnectmedia.com/magento-2-extensions.html
