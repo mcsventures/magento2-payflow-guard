@@ -151,4 +151,6 @@ M-Connect Media builds and maintains Magento 2 stores and extensions. If you nee
 
 - Order Fraud Hold: [GitHub](https://github.com/mcsventures/magento2-order-fraud-hold) | [Product page](https://www.mconnectmedia.com/magento-2-order-fraud-hold.html)
 
+- Guest Coupon Limit: [GitHub](https://github.com/mcsventures/magento2-guest-coupon-limit) | [Product page](https://www.mconnectmedia.com/magento-2-guest-coupon-limit.html)
+
 All our Magento 2 extensions: https://www.mconnectmedia.com/magento-2-extensions.html
