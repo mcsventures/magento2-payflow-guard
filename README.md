@@ -155,4 +155,6 @@ M-Connect Media builds and maintains Magento 2 stores and extensions. If you nee
 
 - Order Comment Author: [GitHub](https://github.com/mcsventures/magento2-order-comment-author) | [Product page](https://www.mconnectmedia.com/magento-2-order-comment-author.html)
 
+- Group Minimum Order: [GitHub](https://github.com/mcsventures/magento2-group-minimum-order) | [Product page](https://www.mconnectmedia.com/magento-2-group-minimum-order.html)
+
 All our Magento 2 extensions: https://www.mconnectmedia.com/magento-2-extensions.html
