@@ -109,6 +109,10 @@ This module is free under the MIT license and comes without warranty. Report pro
 
 M-Connect Media builds and maintains Magento 2 stores and extensions. If you need help patching or checking a store, see our [Magento security audit](https://www.mconnectmedia.com/magento-security-audit) and [Magento support plans](https://www.mconnectmedia.com/magento-support-services).
 
+## Related data
+
+CVE-2026-75650 is one of six Magento holes that CISA, the US cyber security agency, lists as used in real attacks. All 436 published from 2015 to 2026 are in [magento-vulnerability-data](https://github.com/mcsventures/magento-vulnerability-data), as CSV files.
+
 ## More free extensions from M-Connect Media
 
 - Store Health Check: [GitHub](https://github.com/mcsventures/magento2-store-health-check) | [Product page](https://www.mconnectmedia.com/magento-2-store-health-check.html)
